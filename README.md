@@ -149,11 +149,16 @@ IPL-Performance-Analytics-2020-2025/
 
 ## Power BI Dashboard
 
-An interactive Power BI dashboard is included in this project to visualize and analyze IPL performance from 2020 to 2025.
+An interactive Power BI dashboard is included in this project, covering IPL performance from 2020 to 2025.
 
-The dashboard presents team performance, player statistics, match outcomes, season-wise trends and other key IPL insights.
+The dashboard provides insights into:
+- Team performance and win statistics.
+- Player batting and bowling performance.
+- Match results and season-wise comparisons.
+- Runs, wickets and scoring trends.
+- Key performance indicators and visual analytics.
 
-The Power BI project file (`.pbix`) is available in the `Dashboard/` folder.
+**Power BI File:** Available in the `Dashboard/` folder.
 
 ## Dataset Description
 
