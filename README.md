@@ -125,7 +125,7 @@ jupyter lab
 Open `Notebooks/IPL_Analysis.ipynb`. Its first cell locates the project folder automatically, checks/downloads the source files and rebuilds the cleaned tables.
 
 ## Repository structure
-'''
+```
 IPL-Performance-Analytics-2020-2025/
 ├── Dataset/
 │   ├── raw/                 # MIT-licensed upstream source files + notice
@@ -145,7 +145,7 @@ IPL-Performance-Analytics-2020-2025/
 ├── Report/                  # four-page PDF report           
 ├── Dashboard/               # Power BI rebuild notes + starter DAX
 └── requirements.txt
-'''
+```
 
 ## Power BI Dashboard
 
