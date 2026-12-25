@@ -24,7 +24,7 @@ These are results from the pinned community dataset snapshot, not official IPL s
 | **Trend analysis** | **Introduction** |
 | ![Trend analysis](Dashboard/trend_analysis.png) | ![Introduction](Dashboard/introduction.png) |
 
-These 2560 × 1440 PNGs are refreshed previews of the four-page PDF, not screenshots from Power BI Desktop. The PDF report is available at [`Report/IPL_Analytics_Report.pdf`](Report/IPL_Analytics_Report.pdf).
+These 2560 × 1440 PNGs are refreshed previews of the four-page PDF, not screenshots from Power BI Desktop. The PDF report is available at [`Report/IPL_Analytics_Report.pdf`](Report/IPL_Performance_Analysis_2020-2025.pdf).
 
 ## Data source and licence
 
