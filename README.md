@@ -2,7 +2,7 @@
 
 A reproducible IPL performance-analysis project covering six seasons, built with Python, pandas, NumPy, Jupyter and ReportLab. It includes a four-page dashboard-style PDF, exported analysis tables, notebook, source scripts and dashboard screenshots.
 
-![IPL overview dashboard](Screenshots/overview.png)
+![IPL overview dashboard](Dashboard/overview.png)
 
 ## Project highlights
 
