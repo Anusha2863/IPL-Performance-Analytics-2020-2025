@@ -1,0 +1,3 @@
+Carlito Regular and Bold fonts are from The Carlito Project Authors.
+Copyright 2013 The Carlito Project Authors (https://github.com/googlefonts/carlito).
+The font software is licensed under the SIL Open Font License 1.1; see OFL.txt.

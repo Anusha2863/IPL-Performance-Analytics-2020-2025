@@ -1,0 +1,22 @@
+-- Starting point for rebuilding in Power BI. NOT tested in Power BI.
+-- The cleaning script resolves tied-match winners from matches[eliminator].
+-- Load matches.csv, deliveries.csv, deliveries_extras.csv as tables of the same names.
+-- Relationships: matches[match_id] 1-* deliveries[match_id] and deliveries_extras[match_id]
+Total Matches = DISTINCTCOUNT(matches[match_id])
+Total Runs = SUM(deliveries[runs_total])
+Total Wickets = SUM(deliveries[wk])
+Total Sixes = SUM(deliveries[is_six])
+Batter Runs = SUM(deliveries[runs_batter])
+Balls Faced = SUM(deliveries_extras[faced])
+-- use deliveries_extras[Batter] on the axis for strike rate
+Strike Rate = DIVIDE(SUM(deliveries_extras[BatsmanRun]), [Balls Faced]) * 100
+-- use deliveries_extras[Bowler] on the axis for economy
+Economy = DIVIDE(SUM(deliveries_extras[bowl]), SUM(deliveries_extras[legal])) * 6
+-- use deliveries[bowler] on the axis
+Bowler Wickets = CALCULATE([Total Wickets], NOT deliveries[wicket_kind] IN {"run out","retired out","obstructing the field"})
+Runs per Match = DIVIDE([Total Runs], [Total Matches])
+Field First % = DIVIDE(CALCULATE([Total Matches], matches[toss_decision] = "field"), [Total Matches])
+Toss Winner Win % = DIVIDE(COUNTROWS(FILTER(matches, matches[toss_winner] = matches[winner])), COUNTROWS(FILTER(matches, NOT ISBLANK(matches[winner]) && matches[winner] <> "None")))
+
+Tied Matches = CALCULATE(COUNTROWS(matches), matches[result_type] = "tie")
+Super Over Winners = CALCULATE(COUNTROWS(matches), matches[result_type] = "tie", NOT ISBLANK(matches[eliminator]))
