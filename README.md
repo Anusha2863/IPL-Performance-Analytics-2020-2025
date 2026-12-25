@@ -20,9 +20,9 @@ These are results from the pinned community dataset snapshot, not official IPL s
 
 | Overview | Team and player analysis |
 |---|---|
-| ![Overview](Screenshots/overview.png) | ![Team and player analysis](Screenshots/team_player_analysis.png) |
+| ![Overview](Dashboard/overview.png) | ![Team and player analysis](Dashboard/team_player_analysis.png) |
 | **Trend analysis** | **Introduction** |
-| ![Trend analysis](Screenshots/trend_analysis.png) | ![Introduction](Screenshots/introduction.png) |
+| ![Trend analysis](Dashboard/trend_analysis.png) | ![Introduction](Dashboard/introduction.png) |
 
 These 2560 × 1440 PNGs are refreshed previews of the four-page PDF, not screenshots from Power BI Desktop. The PDF report is available at [`Report/IPL_Analytics_Report.pdf`](Report/IPL_Analytics_Report.pdf).
 
