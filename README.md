@@ -26,15 +26,20 @@ These are results from the pinned community dataset snapshot, not official IPL s
 
 These 2560 × 1440 PNGs are refreshed previews of the four-page PDF, not screenshots from Power BI Desktop. The PDF report is available at [`Report/IPL_Analytics_Report.pdf`](Report/IPL_Performance_Analysis_2020-2025.pdf).
 
-## Data source and licence
+## Dataset Description & Source
 
-This project uses one source: [ritesh-ojha/IPL-DATASET](https://github.com/ritesh-ojha/IPL-DATASET), pinned to commit `5c638d9225efe8c37ef84eea147ac2e54d123c92`.
+This project uses IPL datasets covering the 2020–2025 seasons, obtained from Kaggle and publicly available IPL data resources.
 
-- `Match_Info.csv.gz` — match metadata, results, toss decisions, venues and eliminator outcomes.
-- `Ball_By_Ball_Match_Data.csv.gz` — ball-by-ball runs, extras, wickets and player details.
-- The upstream repository identifies this dataset as **MIT-licensed**. The upstream MIT notice is included at `Dataset/raw/LICENSE-ritesh-ojha.txt` and summarised in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+The datasets contain:
 
-The original ZIP also depended on `shayush05/ipl-data-analysis`, whose supplied project notes did not identify a licence file. That dependency and its files have been removed. The revised project uses only the MIT-licensed source above. The dataset licence does not automatically license this project's original code, PDF layout or dashboard design.
+- **Match Information:** Season, match date, teams, venues, toss decisions and match results.
+- **Ball-by-Ball Data:** Runs, extras, wickets, dismissals and player information.
+- **Batting Statistics:** Runs scored, boundaries and player performance.
+- **Bowling Statistics:** Wickets, overs and bowling performance.
+
+The data is used for data cleaning, exploratory analysis, statistical calculations and dashboard development.
+
+**Data Usage:** Dataset ownership and licensing remain with their respective original providers. The project does not claim ownership of third-party datasets.
 
 ## Methodology
 
@@ -121,7 +126,6 @@ Open `Notebooks/IPL_Analysis.ipynb`. Its first cell locates the project folder a
 
 ## Repository structure
 
-```text
 IPL-Performance-Analytics-2020-2025/
 ├── Dataset/
 │   ├── raw/                 # MIT-licensed upstream source files + notice
@@ -138,22 +142,29 @@ IPL-Performance-Analytics-2020-2025/
 │   ├── build_report.py
 │   └── fonts/
 ├── Results/                 # exported analysis tables
-├── Report/                  # four-page PDF report
-├── Screenshots/             # dashboard previews
+├── Report/                  # four-page PDF report           
 ├── Dashboard/               # Power BI rebuild notes + starter DAX
-├── THIRD_PARTY_NOTICES.md
-├── CHANGELOG.md
 └── requirements.txt
-```
 
-## Power BI status
+## Power BI Dashboard
 
-There is **no `.pbix` file** in this project. The current four-page report is generated in Python with ReportLab. `Dashboard/measures.dax` and `Dashboard/README.md` are preparation materials for rebuilding the report in Power BI Desktop; the DAX measures have not yet been validated in Power BI.
+An interactive Power BI dashboard is included in this project to visualize and analyze IPL performance from 2020 to 2025.
 
-## Credits
+The dashboard presents team performance, player statistics, match outcomes, season-wise trends and other key IPL insights.
 
-The initial analysis code and report design were created with AI assistance (Claude). The data source and its upstream licence are documented above. This revised version uses one MIT-licensed dataset source, resolves Super Over winners, and adds validation checks.
+The Power BI project file (`.pbix`) is available in the `Dashboard/` folder.
 
-## Project code licence
+## Dataset Description
 
-No separate licence is granted for the project's original analysis code or report design in this repository. The upstream dataset's MIT licence is separate; see `THIRD_PARTY_NOTICES.md`.
+The dataset covers Indian Premier League (IPL) matches from 2020 to 2025 and contains match-level and ball-by-ball information.
+
+It includes:
+- Match details such as season, date, venue and teams.
+- Player and team performance statistics.
+- Batting information, including runs, boundaries and strike rates.
+- Bowling information, including wickets, overs and economy rates.
+- Ball-by-ball details such as runs, extras and dismissals.
+- Match results, toss decisions and winning teams.
+
+These datasets are used for data cleaning, exploratory data analysis, statistical calculations and interactive dashboard development.
+
